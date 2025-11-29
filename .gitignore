@@ -1,0 +1,20 @@
+# Python相关
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.env
+venv/
+# 断点记录（可选：若不想提交下载记录）
+download_record.json
+# 日志文件
+*.log
+# 下载的图片文件夹（必加！避免提交大文件）
+*/
+!*.py
+!*.gitignore
+!comic_links.txt  # 保留链接文件（若需要）
+# Windows临时文件
+*.tmp
+*.bak
+Thumbs.db
